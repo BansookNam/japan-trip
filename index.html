@@ -962,6 +962,9 @@ a { color: inherit; }
       <input type="checkbox" data-key="v3_ninja"><label><strong>닌자 체험 예약</strong> &#129399; 12/13(일) 17:00, 닌자 체험 카페 오사카 도톤보리 (예약 확인 메일/QR 캡처, 10분 전 도착)</label>
     </div>
     <div class="check-item" onclick="toggleCheck(this)">
+      <input type="checkbox" data-key="v3_flyingjp"><label><strong>플라잉재팬 대여</strong> (파워업 밴드 · 마술지팡이): 12/13 저녁 난바 센터에서 수령, 12/14 저녁 21시 전 반납. 예약 확인서 캡처</label>
+    </div>
+    <div class="check-item" onclick="toggleCheck(this)">
       <input type="checkbox" data-key="v3_card"><label><strong>해외결제 카드</strong> (트래블 카드 등) + 비상용 카드</label>
     </div>
     <div class="check-item" onclick="toggleCheck(this)">
@@ -1399,7 +1402,7 @@ a { color: inherit; }
     </div>
   </div>
 
-  <div class="route-strip">난바 야사카 신사 → 구로몬 시장 → 덴덴타운 → 난바 파크스/난바 CITY 쇼핑(칼디 포함) → 도톤보리 → 닌자 체험 카페(17:00) → 신사이바시 PARCO → 돈키호테</div>
+  <div class="route-strip">난바 야사카 신사 → 구로몬 시장 → 덴덴타운 → 난바 파크스/난바 CITY 쇼핑(칼디 포함) → 도톤보리 → 닌자 체험 카페(17:00) → 신사이바시 PARCO → 돈키호테 → 플라잉재팬(수령)</div>
 
   <div class="map-container">
     <div class="map-label">&#128205; 2일차 주요 이동 경로</div>
@@ -1474,7 +1477,13 @@ a { color: inherit; }
     </div>
     <div class="timeline-item">
       <div class="timeline-num">11</div>
-      <div class="timeline-time">20:15 이후</div>
+      <div class="timeline-time">20:00</div>
+      <div class="timeline-title">&#127915; <a href="https://www.google.com/maps/search/Edion+Namba+Honten+Flying+Japan" target="_blank" rel="noopener" class="place-link">플라잉재팬 난바 센터</a> <img src="https://api.qrserver.com/v1/create-qr-code/?size=60x60&data=https://www.google.com/maps/search/Edion+Namba+Honten+Flying+Japan" alt="QR" class="qr-inline"> <span class="info-tag warning">대여 수령</span></div>
+      <div class="timeline-desc">USJ용 <strong>파워업 밴드 · 마술지팡이</strong> 받기 (1박 2일 대여). 에디온 난바 본점 1층, 난카이 난바역에서 도보 1분. 센터 운영 09:00~21:00이라 <strong>20:30 전에 도착</strong>하세요. 예약 확인서(캡처)를 보여주세요</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-num">12</div>
+      <div class="timeline-time">20:30 이후</div>
       <div class="timeline-title">&#127860; 저녁 식사 후 숙소</div>
       <div class="timeline-desc">저녁 식사 후 난바역 → 마쓰야마치역 약 7분</div>
     </div>
@@ -1492,7 +1501,7 @@ a { color: inherit; }
     </div>
   </div>
 
-  <div class="route-strip">숙소 → 지하철·JR 환승 → 유니버설 스튜디오 재팬 → 하루 종일 → 숙소</div>
+  <div class="route-strip">숙소 → 지하철·JR 환승 → 유니버설 스튜디오 재팬 → 하루 종일 → 난바(대여 반납) → 숙소</div>
 
   <div class="card">
     <h3>&#128506;&#65039; USJ 파크 안 지도</h3>
@@ -1558,12 +1567,19 @@ a { color: inherit; }
       <div class="timeline-num">7</div>
       <div class="timeline-time">18:30</div>
       <div class="timeline-title">&#128649; USJ 출발</div>
+      <div class="timeline-desc">퇴장 전에 <strong>밴드 · 지팡이</strong>가 가방에 있는지 확인하세요</div>
     </div>
     <div class="timeline-item">
       <div class="timeline-num">8</div>
       <div class="timeline-time">19:30</div>
-      <div class="timeline-title">&#127968; 숙소 복귀</div>
-      <div class="timeline-desc">니시쿠조역 → 마쓰야마치역<br><span class="info-tag">약 45~60분</span></div>
+      <div class="timeline-title">&#127915; <a href="https://www.google.com/maps/search/Edion+Namba+Honten+Flying+Japan" target="_blank" rel="noopener" class="place-link">플라잉재팬 난바 센터</a> <img src="https://api.qrserver.com/v1/create-qr-code/?size=60x60&data=https://www.google.com/maps/search/Edion+Namba+Honten+Flying+Japan" alt="QR" class="qr-inline"> <span class="info-tag warning">대여 반납</span></div>
+      <div class="timeline-desc">니시쿠조역에서 한신 난바선을 타고 오사카난바역으로 이동 (도착 예상 19:30, 추정). 에디온 난바 본점 1층, <strong>21:00 전 반납</strong>. USJ에서 늦게 나오면 바로 난바로 오세요</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-num">9</div>
+      <div class="timeline-time">20:00 이후</div>
+      <div class="timeline-title">&#127968; 저녁 식사 후 숙소</div>
+      <div class="timeline-desc">난바에서 저녁 식사 후 난바역 → 마쓰야마치역 약 7분</div>
     </div>
   </div>
 
